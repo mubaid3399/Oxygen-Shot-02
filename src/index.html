@@ -1,0 +1,666 @@
+<!doctype html>
+<html>
+<head>
+  <link rel="icon" type="image/png" href="/src/images/fav-cion.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Oxygen shot 02</title>
+</head>
+<style>
+  @keyframes pulseOpacity {
+    0%, 100% {
+      opacity: 0.5;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+
+  .for-opp{
+    animation: pulseOpacity 2s infinite ease-in-out;
+  }
+</style>
+
+<body style="font-family: 'Roboto';">
+    <!-- header section -->
+<header class="relative w-full h-screen bg-cover bg-center flex items-center justify-center text-center px-4" style="background-image: url('https://oxygenshot02-updated.netlify.app/images/product-6.jpg');">
+
+  <!-- FIXED NAVBAR -->
+  <div class="fixed top-0 left-0 w-full backdrop-blur-md shadow z-50">
+    <div class="w-[86%] mx-auto py-5 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="#" class="text-[1.5rem] font-bold text-[#023E8A]">
+        <span class="text-[#0069B4]">OXYGEN</span> SHOT O2
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="hidden md:flex gap-7">
+        <li><a href="#" class="font-[500] text-[#333333] hover:text-[#0069B4] transition-colors">Home</a></li>
+        <li><a href="#features" class="font-[500] text-[#333333] hover:text-[#0069B4] transition-colors">Features</a></li>
+        <li><a href="#products" class="font-[500] text-[#333333] hover:text-[#0069B4] transition-colors">Products</a></li>
+        <li><a href="#usage" class="font-[500] text-[#333333] hover:text-[#0069B4] transition-colors">Usage</a></li>
+        <li><a href="#contact" class="font-[500] text-[#333333] hover:text-[#0069B4] transition-colors">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger (Mobile) -->
+      <div class="md:hidden cursor-pointer z-50" id="hamburger-toggle">
+        <i class="fas fa-bars text-2xl text-[#333333]" id="hamburger-icon"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="fixed top-[80px] left-0 h-[70vh] w-full bg-white/90 backdrop-blur-md z-40 transform -translate-x-full transition-transform duration-300 ease-in-out md:hidden">
+    <ul class="flex flex-col items-center justify-center h-full gap-8">
+      <li><a href="#" class="font-[500] text-lg text-[#333333] hover:text-[#0069B4]">Home</a></li>
+      <li><a href="#features" class="font-[500] text-lg text-[#333333] hover:text-[#0069B4]">Features</a></li>
+      <li><a href="#products" class="font-[500] text-lg text-[#333333] hover:text-[#0069B4]">Products</a></li>
+      <li><a href="#usage" class="font-[500] text-lg text-[#333333] hover:text-[#0069B4]">Usage</a></li>
+      <li><a href="#contact" class="font-[500] text-lg text-[#333333] hover:text-[#0069B4]">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Banner Text Centered -->
+  <section class="flex flex-col items-center gap-6 md:gap-9">
+    <h1 class="text-4xl md:text-5xl text-[#0069B4] font-bold">Precision-Targeted Oxygen Therapy</h1>
+    <p class="text-[#3E4247] text-lg max-w-2xl">
+      Pure Canned Oxygen To Go in portable, easy-to-use, and completely recyclable canisters.
+      Designed for modern life challenges.
+    </p>
+    <button class="bg-[#0069B4] font-[500] cursor-pointer text-white py-3 px-8 rounded-sm hover:bg-[#005A9E] transition-all duration-300">
+      Explore Products
+    </button>
+  </section>
+</header>
+
+
+<!-- main section -->
+ <main class="w-[100%] mx-auto">
+  <!-- Why Choose Oxygen Shot O2? -->
+    <section class="w-[86%] mx-auto">
+    <!-- main heading -->
+    <div class="main-heading flex flex-col gap-6 items-center mt-24 mb-5">
+        <h1 class="text-3xl font-bold text-[#0069B4] text-center">
+            Why Choose Oxygen Shot O2?
+        </h1>
+        <p class="text-lg text-[#383838] text-center">
+            Our competitive advantages tha<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-[#0069B4] after:mt-1">t set us a</span>part from other oxygen products </p>
+    </div>
+    <!-- main carts section-->
+    <div class="cart-container p-lg-8">
+  <div class="cart grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+    
+    <!-- Card 1 -->
+    <div class="bg-[#F8F9FA] p-4 rounded ">
+        <div class="content p-4 flex items-center flex-col gap-7">
+     <i class="fas fa-bullseye text-[#0069B4] text-5xl"></i>
+     <h1 class="text-2xl font-bold text-[#0069B4] text-center">Precision-Targeted Formulations</h1>
+      <p class="text-gray-600 text-center">Unlike competitors who offer general-purpose products, we provide specialized formulations scientifically designed for specific use cases.</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-[#F8F9FA] p-4 rounded ">
+        <div class="content p-4 flex items-center flex-col gap-7">
+     <i class="fas fa-leaf text-[#0069B4] text-5xl"></i>
+     <h1 class="text-2xl font-bold text-[#0069B4] text-center">Eco-Innovation</h1>
+      <p class="text-gray-600 text-center">100% recyclable packaging with industry-leading sustainability practices, including a canister return program that offers discounts on future purchases.</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-[#F8F9FA] p-4 rounded ">
+        <div class="content p-4 flex items-center flex-col gap-7">
+     <i class="fas fa-wind text-[#0069B4] text-5xl"></i>
+     <h1 class="text-2xl font-bold text-[#0069B4] text-center">Smart Delivery System</h1>
+      <p class="text-gray-600 text-center">Patented nozzle design that maximizes oxygen absorption and minimizes waste, delivering more usable oxygen per canister than competitors.</p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+   <div class="bg-[#F8F9FA] p-4 rounded ">
+        <div class="content p-4 flex items-center flex-col gap-7">
+     <i class="fas fa-qrcode text-[#0069B4] text-5xl"></i>
+     <h1 class="text-2xl font-bold text-[#0069B4] text-center">Digital Integration</h1>
+      <p class="text-gray-600 text-center">QR code on each canister linking to usage tutorials, health tracking, and a community platform for each specific use case.</p>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-[#F8F9FA] p-4 rounded ">
+        <div class="content p-4 flex items-center flex-col gap-7">
+     <i class="fas fa-flask text-[#0069B4] text-5xl"></i>
+     <h1 class="text-2xl font-bold text-[#0069B4] text-center">99.5% Pure Oxygen</h1>
+      <p class="text-gray-600 text-center">Our products contain the highest purity oxygen available in the recreational market, ensuring maximum benefit with every breath.</p>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+  <div class="bg-[#F8F9FA] p-4 rounded ">
+        <div class="content p-4 flex items-center flex-col gap-7">
+     <i class="fas fa-shield-alt text-[#0069B4] text-5xl"></i>
+     <h1 class="text-2xl font-bold text-[#0069B4] text-center">Transparent Sourcing</h1>
+      <p class="text-gray-600 text-center">Clear information about oxygen sourcing, purity testing, and quality control measures, building trust with increasingly conscious consumers.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+<!-- Our Product Line -->
+ <section class="w-[100%] bg-[#F8F9FA] py-7 mt-7">
+  <div class="w-[86%] mx-auto py-1">
+    <!-- products heading -->
+    <div class="main-heading flex flex-col gap-6 items-center mt-24 mb-7">
+      <h1 class="text-3xl font-bold text-[#0069B4] text-center">
+        Our Product Line
+      </h1>
+      <p class="text-lg text-[#383838] text-center">
+        Specialized formul<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-[#0069B4] after:mt-1">ations for y</span>our specific needs
+      </p>
+    </div>
+
+    <!-- products cards -->
+    <div class="carts grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      
+      <!-- Card 1: Urban Shield -->
+  <div class="product-card content rounded-lg shadow-lg p-5 bg-white relative transition-all duration-300 ease-in-out max-w-xl mx-auto hover:shadow-2xl">
+  <div class="coming-soon flex items-center justify-end mb-1.5">
+    <p class="for-opp font-bold text-white text-[0.8rem] rounded-4xl px-2 py-1 bg-red-500 w-fit">Coming Soon</p>
+  </div>
+
+  <div class="main-content flex items-center flex-col gap-7 text-center">
+    <h1 class="text-2xl font-bold text-green-500">
+      O2 Ur
+      <span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-green-500 after:mt-1">ban S</span>hield
+    </h1>
+
+    <div class="text-container w-full overflow-hidden">
+      <p class="text-[#333333] font-[400] text-start">
+        Protection from Air Pollution. Enhanced with antioxidants to combat pollution
+        <span id="moreText" class="more-text block max-h-0 overflow-hidden transition-all duration-500 ease-in-out opacity-0">
+          Ideal for urban professionals, commuters, and office workers in polluted environments. Our proprietary formula creates a protective barrier that filters out harmful particles while allowing your skin to breathe naturally.
+        </span>
+      </p>
+    </div>
+
+    <button id="toggleBtn" class="read-more-btn text-green-500 bg-[#E6F7F2] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#D0EEE8]">
+      Read more <i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+</div>
+  <div class="text-center mt-4 hidden" id="readLessWrapper">
+    <button class="read-less-btn text-green-500 bg-[#E6F7F2] cursor-pointer rounded-4xl px-4 py-1">
+      Read less <i class="fa-solid fa-chevron-up text-sm ml-2"></i>
+    </button>
+  </div>
+
+      <!-- Card 2: Summit -->
+    <div class="product-card content rounded-lg shadow-lg p-5 bg-white relative transition-all duration-300 ease-in-out max-w-xl mx-auto hover:shadow-2xl">
+  <div class="coming-soon flex items-center justify-end mb-1.5">
+    <p class="for-opp font-bold text-white text-[0.8rem] rounded-4xl px-2 py-1 bg-red-500 w-fit">Coming Soon</p>
+  </div>
+
+  <div class="main-content flex items-center flex-col gap-7 text-center">
+    <h1 class="text-2xl font-bold text-blue-500">
+      O2
+      <span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-blue-500 after:mt-1"> Sum</span>mit
+    </h1>
+
+    <div class="text-container w-full overflow-hidden">
+      <p class="text-[#333333] font-[400] text-start">
+       Conquer High Altitudes. Higher oxygen concentration optimized for altitude
+        <span id="moreText" class="more-text block max-h-0 overflow-hidden transition-all duration-500 ease-in-out opacity-0">
+         adjustment. Perfect for hikers, mountain climbers, and tourists in high-altitude areas.
+        </span>
+      </p>
+    </div>
+    <button id="toggleBtn" class="read-more-btn text-blue-500 bg-[#E0F2FE] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#cce9fc]">
+      Read more <i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+</div>
+  <div class="text-center mt-4 hidden" id="readLessWrapper">
+    <button id="toggleBtn" class="read-more-btn text-blue-500 bg-[#E0F2FE] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#cce9fc]">
+      Read less<i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+
+
+      <!-- Card 3: Vital -->
+       <div class="product-card content rounded-lg shadow-lg p-5 bg-white relative transition-all duration-300 ease-in-out max-w-xl mx-auto hover:shadow-2xl">
+  <div class="coming-soon flex items-center justify-end mb-1.5">
+    <p class="for-opp font-bold text-white text-[0.8rem] rounded-4xl px-2 py-1 bg-red-500 w-fit">Coming Soon</p>
+  </div>
+
+  <div class="main-content flex items-center flex-col gap-7 text-center">
+    <h1 class="text-2xl font-bold text-red-500">O<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-red-500 after:mt-1">2 Vit</span>al </h1>
+      
+   
+
+    <div class="text-container w-full overflow-hidden">
+      <p class="text-[#333333] font-[400] text-start">
+      Support for Seniors. Gentle flow rate designed specifically for seniors. Ideal for
+        <span id="moreText" class="more-text block max-h-0 overflow-hidden transition-all duration-500 ease-in-out opacity-0">
+       elderly individuals with reduced lung capacity seeking respiratory support.
+        </span>
+      </p>
+    </div>
+    <button id="toggleBtn" class="read-more-btn text-red-500 bg-[#FEE2E2] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FEE2E2]">
+      Read more <i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+</div>
+  <div class="text-center mt-4 hidden" id="readLessWrapper">
+    <button id="toggleBtn" class="read-more-btn text-red-500 bg-[#FEE2E2] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FEE2E2]">
+      Read less<i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+
+      <!-- Card 4: Breathe Easy -->
+          <div class="product-card content rounded-lg shadow-lg p-5 bg-white relative transition-all duration-300 ease-in-out max-w-xl mx-auto hover:shadow-2xl">
+  <div class="coming-soon flex items-center justify-end mb-1.5">
+    <p class="for-opp font-bold text-white text-[0.8rem] rounded-4xl px-2 py-1 bg-red-500 w-fit">Coming Soon</p>
+  </div>
+
+  <div class="main-content flex items-center flex-col gap-7 text-center">
+    <h1 class="text-2xl font-bold text-purple-500">O2 Br<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-purple-500 after:mt-1">eathe</span> Easy </h1>
+      
+   
+
+    <div class="text-container w-full overflow-hidden">
+      <p class="text-[#333333] font-[400] text-start">
+    Respiratory Comfort. Formulated with a gentle delivery system for respiratory
+        <span id="moreText" class="more-text block max-h-0 overflow-hidden transition-all duration-500 ease-in-out opacity-0">
+       comfort. Perfect for people with lung issues and temporary breathing difficulties.
+        </span>
+      </p>
+    </div>
+    <button id="toggleBtn" class="read-more-btn text-purple-500 bg-[#EDE9FE] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-#EDE9FE]">
+      Read more <i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+        </div>
+      <div class="text-center mt-4 hidden" id="readLessWrapper">
+    <button id="toggleBtn" class="read-more-btn text-red-500 bg-[#FEE2E2] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FEE2E2]">
+      Read less<i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+        </div>
+      <!-- Card 5: Power -->
+          <div class="product-card content rounded-lg shadow-lg p-5 bg-white relative transition-all duration-300 ease-in-out max-w-xl mx-auto hover:shadow-2xl">
+  <div class="coming-soon flex items-center justify-end mb-1.5">
+    <p class="for-opp font-bold text-white text-[0.8rem] rounded-4xl px-2 py-1 bg-red-500 w-fit">Coming Soon</p>
+  </div>
+
+  <div class="main-content flex items-center flex-col gap-7 text-center">
+    <h1 class="text-2xl font-bold text-yellow-500">O<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-yellow-500 after:mt-1">2 Pow</span>er </h1>
+      
+   
+
+    <div class="text-container w-full overflow-hidden">
+      <p class="text-[#333333] font-[400] text-start">
+    Fitness Performance & Recovery. Enhanced with electrolytes for improved recovery.
+        <span id="moreText" class="more-text block max-h-0 overflow-hidden transition-all duration-500 ease-in-out opacity-0">
+     Designed for athletes, fitness enthusiasts, and gym-goers seeking performance enhancement.
+        </span>
+      </p>
+    </div>
+    <button id="toggleBtn" class="read-more-btn text-yellow-500 bg-[#FEF3C7] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FEF3C7]">
+      Read more <i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+        </div>
+      <div class="text-center mt-4 hidden" id="readLessWrapper">
+    <button id="toggleBtn" class="read-more-btn text-yellow-500 bg-[#FEF3C7] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FEF3C7]">
+      Read less<i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+        </div>
+
+      <!-- Card 6: Social -->
+      <div class="product-card content rounded-lg shadow-lg p-5 bg-white relative transition-all duration-300 ease-in-out max-w-xl mx-auto hover:shadow-2xl">
+  <div class="coming-soon flex items-center justify-end mb-1.5">
+    <p class="for-opp font-bold text-white text-[0.8rem] rounded-4xl px-2 py-1 bg-red-500 w-fit">Coming Soon</p>
+  </div>
+
+  <div class="main-content flex items-center flex-col gap-7 text-center">
+   <h1 class="text-2xl font-bold text-pink-500">O<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-pink-500 after:mt-1">2 Soc</span>ial </h1>
+      
+   
+
+    <div class="text-container w-full overflow-hidden">
+      <p class="text-[#333333] font-[400] text-start">
+   Energy for Crowded Spaces. Compact, shareable design with refreshing citrus
+        <span id="moreText" class="more-text block max-h-0 overflow-hidden transition-all duration-500 ease-in-out opacity-0">
+     notes. Perfect for social gatherings, crowded venues, and travel in populated areas.
+        </span>
+      </p>
+    </div>
+    <button id="toggleBtn" class="read-more-btn text-pink-500 bg-[#FCE7F3] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FCE7F3]">
+      Read more <i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+  </div>
+        </div>
+      <div class="text-center mt-4 hidden" id="readLessWrapper">
+    <button id="toggleBtn" class="read-more-btn text-pink-500 bg-[#FCE7F3] cursor-pointer rounded-4xl px-3 py-1 transition-all duration-300 hover:bg-[#FCE7F3]">
+      Read less<i id="chevronIcon" class="fa-solid fa-chevron-down text-sm ml-2 transition-transform duration-300"></i>
+    </button>
+        </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Usage Scenarios -->
+
+ 
+  <div class="w-[86%] mx-auto">
+     <!-- useage heading -->
+    <div class="main-heading flex flex-col gap-6 items-center mt-24 mb-7">
+      <h1 class="text-3xl font-bold text-[#0069B4] text-center">
+      Usage Scenarios
+      </h1>
+      <p class="text-lg text-[#383838] text-center">
+        See how Oxygen Shot <span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-[#0069B4] after:mt-1">02 can enh</span>ance your daily activities
+      </p>
+    </div>
+      </div>
+    </section>
+    <!-- useage carts -->
+ <section class="bg-white py-10 px-4 w-[90%] mx-auto">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+      
+      <!-- Card 1 -->
+      <div class="rounded-lg bg-[#F8F9FA] overflow-hidden">
+        <img src="https://oxygenshot02-updated.netlify.app/images/product-1.jpg" alt="Hiking Oxygen" class="w-full h-48 md:h-56 object-cover">
+        <div class="p-5 md:p-6">
+          <h3 class="text-[#0069B4] font-bold text-lg md:text-xl mb-3">Hiking with Oxygen Shot O2</h3>
+          <p class="text-gray-700 text-sm md:text-base">
+            Enhance your hiking experience with Oxygen Shot O2. Perfect for high-altitude trails where oxygen levels are lower. Keep it in your backpack for quick access when you need that extra boost of energy.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#F8F9FA] rounded-lg   overflow-hidden  ">
+        <img src="https://oxygenshot02-updated.netlify.app/images/product-6.jpg" alt="Gym Performance" class="w-full h-48 md:h-56 object-cover">
+        <div class="p-5 md:p-6">
+          <h3 class="text-[#0069B4] font-bold text-lg md:text-xl mb-3">Gym Performance with Oxygen Shot O2</h3>
+          <p class="text-gray-700 text-sm md:text-base">
+            Maximize your workout performance with Oxygen Shot O2. Place it on your treadmill or keep it in your gym bag for quick access during intense training sessions. Helps with recovery and endurance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#F8F9FA] rounded-lg overflow-hidden ">
+        <img src="https://oxygenshot02-updated.netlify.app/images/product-3.jpg" alt="Cycling Oxygen" class="w-full h-48 md:h-56 object-cover">
+        <div class="p-5 md:p-6">
+          <h3 class="text-[#0069B4] font-bold text-lg md:text-xl mb-3">Cycling with Oxygen Shot O2</h3>
+          <p class="text-gray-700 text-sm md:text-base">
+            Improve your cycling endurance with Oxygen Shot O2. The portable design fits perfectly in your jersey pocket or bike mount, providing quick oxygen boosts during challenging rides.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-[#F8F9FA] rounded-lg  overflow-hidden">
+        <img src="https://oxygenshot02-updated.netlify.app/images/product-4.jpg" alt="Hiking Oxygen" class="w-full h-48 md:h-56 object-cover">
+        <div class="p-5 md:p-6">
+          <h3 class="text-[#0069B4] font-bold text-lg md:text-xl mb-3">Hiking with Oxygen Shot O2</h3>
+          <p class="text-gray-700 text-sm md:text-base">
+            Enhance your hiking experience with Oxygen Shot O2. Perfect for high-altitude trails where oxygen levels are lower. Keep it in your backpack for quick access when you need that extra boost of energy.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-[#F8F9FA] rounded-lg overflow-hidden ">
+        <img src="https://oxygenshot02-updated.netlify.app/images/product-5.jpg" alt="Gym Performance" class="w-full h-48 md:h-56 object-cover">
+        <div class="p-5 md:p-6">
+          <h3 class="text-[#0069B4] font-bold text-lg md:text-xl mb-3">Gym Performance with Oxygen Shot O2</h3>
+          <p class="text-gray-700 text-sm md:text-base">
+            Maximize your workout performance with Oxygen Shot O2. Place it on your treadmill or keep it in your gym bag for quick access during intense training sessions. Helps with recovery and endurance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-[#F8F9FA] rounded-lg overflow-hidden">
+        <img src="https://oxygenshot02-updated.netlify.app/images/product-2.jpg" alt="Cycling Oxygen" class="w-full h-48 md:h-56 object-cover">
+        <div class="p-5 md:p-6">
+          <h3 class="text-[#0069B4] font-bold text-lg md:text-xl mb-3">Cycling with Oxygen Shot O2</h3>
+          <p class="text-gray-700 text-sm md:text-base">
+            Improve your cycling endurance with Oxygen Shot O2. The portable design fits perfectly in your jersey pocket or bike mount, providing quick oxygen boosts during challenging rides.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+
+<section class="w-[100%] bg-[#F8F9FA]">
+  <div class="w-[90%] md:w-[60%] mx-auto">
+      <!-- working heading -->
+    <div class="main-heading flex flex-col gap-6 items-center py-6 mb-7">
+      <h1 class="text-3xl font-bold text-[#0069B4] text-center">
+      How It Works
+      </h1>
+      <p class="text-lg text-[#383838] text-center">
+       Simple, effe<span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-[#0069B4] after:mt-1">ctive, and</span> convenient
+      </p>
+    </div>
+    <!-- heading -->
+<div class="border-s-4 border-s-[#023E8A] p-4 space-y-8 md:space-y-0">
+  <!-- Twist to Activate -->
+  <div class="group flex flex-row gap-4 items-start w-full">
+    <!-- Circle Number -->
+    <div class="flex-shrink-0">
+      <div class="h-[60px] bg-white w-[60px] rounded-full text-[#0069B4] z-20 text-3xl border-[3px] border-[#0069B4] flex items-center justify-center transition-all duration-150 ease-in group-hover:scale-110 group-hover:bg-[#0069B4] group-hover:text-white" 
+           style="box-shadow: 0 0 6px rgba(0, 105, 180, 0.4);">
+        <h1>1</h1>
+      </div>
+    </div>
+
+    <!-- Content Box -->
+    <div class="bg-white w-full px-4 py-5 rounded-2xl border-s-4 border-[#8ECAE6] relative shadow-lg transform transition duration-300 group-hover:translate-x-1.5 group-hover:border-s-[#023E8A]">
+      <!-- Triangle -->
+      <div class="absolute top-0 right-0 w-0 h-0 border-t-[45px] border-l-[45px] border-t-[#0069B4] border-l-transparent opacity-20 group-hover:opacity-30 transition-all duration-300 ease-in-out rounded-tr-[10px] rounded-tl-none rounded-br-none rounded-bl-none"></div>
+
+      <h1 class="text-2xl font-bold text-[#023E8A]">Twist to Activate</h1>
+      <p class="text-sm text-[#454545]">Simply twist the cap to activate the oxygen flow system.</p>
+    </div>
+  </div>
+
+  <!-- Inhale Deeply -->
+  <div class="group flex flex-row gap-4 items-start w-full mt-6">
+    <!-- Circle Number -->
+    <div class="flex-shrink-0">
+      <div class="h-[60px] bg-white w-[60px] rounded-full text-[#0069B4] z-20 text-3xl border-[3px] border-[#0069B4] flex items-center justify-center transition-all duration-150 ease-in group-hover:scale-110 group-hover:bg-[#0069B4] group-hover:text-white" 
+           style="box-shadow: 0 0 6px rgba(0, 105, 180, 0.4);">
+        <h1>2</h1>
+      </div>
+    </div>
+
+    <!-- Content Box -->
+    <div class="bg-white w-full px-4 py-5 rounded-2xl border-s-4 border-[#8ECAE6] relative shadow-lg transform transition duration-300 group-hover:translate-x-1.5 group-hover:border-s-[#023E8A]">
+      <!-- Triangle -->
+      <div class="absolute top-0 right-0 w-0 h-0 border-t-[45px] border-l-[45px] border-t-[#0069B4] border-l-transparent opacity-20 group-hover:opacity-30 transition-all duration-300 ease-in-out rounded-tr-[10px] rounded-tl-none rounded-br-none rounded-bl-none"></div>
+
+      <h1 class="text-2xl font-bold text-[#023E8A]">Inhale Deeply</h1>
+      <p class="text-sm text-[#454545]">Place the nozzle near your mouth and take a deep breath.</p>
+    </div>
+  </div>
+
+  <!-- Feel the Difference -->
+  <div class="group flex flex-row gap-4 items-start w-full mt-6">
+    <!-- Circle Number -->
+    <div class="flex-shrink-0">
+      <div class="h-[60px] bg-white w-[60px] rounded-full text-[#0069B4] z-20 text-3xl border-[3px] border-[#0069B4] flex items-center justify-center transition-all duration-150 ease-in group-hover:scale-110 group-hover:bg-[#0069B4] group-hover:text-white" 
+           style="box-shadow: 0 0 6px rgba(0, 105, 180, 0.4);">
+        <h1>3</h1>
+      </div>
+    </div>
+
+    <!-- Content Box -->
+    <div class="bg-white w-full px-4 py-5 rounded-2xl border-s-4 border-[#8ECAE6] relative shadow-lg transform transition duration-300 group-hover:translate-x-1.5 group-hover:border-s-[#023E8A]">
+      <!-- Triangle -->
+      <div class="absolute top-0 right-0 w-0 h-0 border-t-[45px] border-l-[45px] border-t-[#0069B4] border-l-transparent opacity-20 group-hover:opacity-30 transition-all duration-300 ease-in-out rounded-tr-[10px] rounded-tl-none rounded-br-none rounded-bl-none"></div>
+
+      <h1 class="text-2xl font-bold text-[#023E8A]">Feel the Difference</h1>
+      <p class="text-sm text-[#454545]">Experience the immediate benefits of 99.5% pure oxygen.</p>
+    </div>
+  </div>
+
+  <!-- Recycle -->
+  <div class="group flex flex-row gap-4 items-start w-full mt-6">
+    <!-- Circle Number -->
+    <div class="flex-shrink-0">
+      <div class="h-[60px] bg-white w-[60px] rounded-full text-[#0069B4] z-20 text-3xl border-[3px] border-[#0069B4] flex items-center justify-center transition-all duration-150 ease-in group-hover:scale-110 group-hover:bg-[#0069B4] group-hover:text-white" 
+           style="box-shadow: 0 0 6px rgba(0, 105, 180, 0.4);">
+        <h1>4</h1>
+      </div>
+    </div>
+
+    <!-- Content Box -->
+    <div class="bg-white w-full px-4 py-5 rounded-2xl border-s-4 border-[#8ECAE6] relative shadow-lg transform transition duration-300 group-hover:translate-x-1.5 group-hover:border-s-[#023E8A]">
+      <!-- Triangle -->
+      <div class="absolute top-0 right-0 w-0 h-0 border-t-[45px] border-l-[45px] border-t-[#0069B4] border-l-transparent opacity-20 group-hover:opacity-30 transition-all duration-300 ease-in-out rounded-tr-[10px] rounded-tl-none rounded-br-none rounded-bl-none"></div>
+
+      <h1 class="text-2xl font-bold text-[#023E8A]">Recycle</h1>
+      <p class="text-sm text-[#454545]">Return empty canisters for recycling and receive discounts on future purchases.</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+  </div>
+ 
+<!-- Get in Touch  -->
+
+<section class="w-[100%] bg-[#024591] mt-4">
+  <div class="w-[90%] md:w-[50%] mx-auto py-10 flex items-center flex-col gap-8">
+    <h1 class=" text-3xl font-bold text-white text-center">Get in Touch with Oxygen Shot O2</h1>
+    <p class="text-center text-white">Have questions or need more info? Our team is here to help you breathe better and live stronger with targeted oxygen therapy.</p>
+<button class="bg-white px-7 py-3 cursor-pointer text-[#036BB5] font-medium rounded-lg text-center transform transition-all duration-200 hover:-translate-y-0.5 hover:text-[#025a9b]">
+  Contact Us
+</button>
+  </div>
+</section>
+ </main>
+
+<!-- footer section -->
+
+<footer class="w-[100%] bg-[#0A0B1A]">
+<section class="w-[86%] mx-auto py-10 flex items-center flex-wrap  justify-between">
+  <!-- Left Content -->
+  <div class="content flex items-start gap-12 flex-col mb-6 lg:mb-0">
+    <div class="logo">
+      <h1 class="text-4xl font-bold text-[#015EA9]">
+        <span class="relative inline-block after:content-[''] after:block after:h-[3px] after:w-full after:bg-[#0069B4] after:mt-1">Ox</span>ygen Shot O2
+      </h1>
+    </div>
+
+    <div class="link flex flex-col gap-5">
+      <!-- Address -->
+      <div class="flex items-center gap-4">
+        <div class="icon bg-[#161726] w-fit flex items-center justify-center border border-[#151521] rounded-lg">
+          <i class="fa-solid fa-location-dot text-[#0069B4] py-3 px-4"></i>
+        </div>
+        <p class="text-[#9C9CA2]">US - 2097 Prospect Ave Eastmeadow NY 11554</p>
+      </div>
+
+      <!-- Email -->
+      <div class="flex items-center gap-4">
+        <div class="icon bg-[#161726] w-fit flex items-center justify-center border border-[#151521] rounded-lg">
+          <i class="fa-solid fa-envelope text-[#0069B4] py-3 px-4"></i>
+        </div>
+        <a href="#" class="text-[#9C9CA2] hover:text-[#0069B4] transition-all ease-in duration-150">info@deep-ai.us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Side Box (Navigation Section) -->
+  <div class="form bg-[#080915] p-7 rounded-xl w-[350px]">
+    <!-- Header -->
+    <div class="form-header flex items-center gap-2 mb-6">
+      <span class="text-[#0069B4] text-4xl leading-3">•</span>
+      <div class="h-[2px] w-6 bg-[#0069B4]"></div>
+      <h1 class="text-white text-base font-bold px-2 py-1 rounded-sm">Navigate Our World</h1>
+    </div>
+
+    <!-- Menu Items -->
+   <div class="flex flex-col gap-3">
+  <!-- Menu Item 01 -->
+  <a href="#" class="group">
+    <div class="flex items-center justify-between gap-5 bg-[#191A26] py-2 px-4 rounded-lg transition-all duration-300 transform group-hover:translate-x-1 group-hover:translate-y-1 group-hover:bg-[#212121]">
+      <div class="flex gap-4 items-center">
+        <span class="text-[#0069B4] group-hover:text-white font-semibold text-sm">01</span>
+        <p class="text-[#AFB0B3] group-hover:text-white">Features</p>
+      </div>
+      <span class="text-[#0069B4] text-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">→</span>
+    </div>
+  </a>
+
+  <!-- Menu Item 02 -->
+  <a href="#" class="group">
+    <div class="flex items-center justify-between gap-5 bg-[#191A26] py-2 px-4 rounded-lg transition-all duration-300 transform group-hover:translate-x-1 group-hover:translate-y-1 group-hover:bg-[#212121]">
+      <div class="flex gap-4 items-center">
+        <span class="text-[#0069B4] group-hover:text-white font-semibold text-sm">02</span>
+        <p class="text-[#AFB0B3] group-hover:text-white">Products</p>
+      </div>
+      <span class="text-[#0069B4] text-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">→</span>
+    </div>
+  </a>
+
+  <!-- Menu Item 03 -->
+  <a href="#" class="group">
+    <div class="flex items-center justify-between gap-5 bg-[#191A26] py-2 px-4 rounded-lg transition-all duration-300 transform group-hover:translate-x-1 group-hover:translate-y-1 group-hover:bg-[#212121]">
+      <div class="flex gap-4 items-center">
+        <span class="text-[#0069B4] group-hover:text-white font-semibold text-sm">03</span>
+        <p class="text-[#AFB0B3] group-hover:text-white">Usage Scenarios</p>
+      </div>
+      <span class="text-[#0069B4] text-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">→</span>
+    </div>
+  </a>
+
+  <!-- Menu Item 04 -->
+  <a href="#" class="group">
+    <div class="flex items-center justify-between gap-5 bg-[#191A26] py-2 px-4 rounded-lg transition-all duration-300 transform group-hover:translate-x-1 group-hover:translate-y-1 group-hover:bg-[#212121]">
+      <div class="flex gap-4 items-center">
+        <span class="text-[#0069B4] group-hover:text-white font-semibold text-sm">04</span>
+        <p class="text-[#AFB0B3] group-hover:text-white">Contact Us</p>
+      </div>
+      <span class="text-[#0069B4] text-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">→</span>
+    </div>
+  </a>
+</div>
+
+    </div>
+  </div>
+</section>
+ <section class="w-[86%] mx-auto">
+  <hr class="text-[#161726]">
+  <div class="text-white flex items-center flex-wrap  justify-center gap-3 text-[0.9rem] py-7">
+    <a class="cursor-pointer">© 2025</a>
+    <div class="h-3 border border-[#383C40]"></div>
+    <a class="cursor-pointer">Oxygen Shot O2</a>
+    <div class="h-3 border border-[#383C40]"></div>
+    <a class="cursor-pointer">All Rights Reserved</a>
+  </div>
+ </section>
+</footer>
+<script src="/src/script.js"></script>
+</body>
+</html>
